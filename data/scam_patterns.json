@@ -1,0 +1,46 @@
+[
+  {
+    "scam_type": "Fake Apple Support Alert",
+    "warning_signs": ["Pop-up claiming Mac is infected", "Fake virus warnings", "Request to call suspicious number"],
+    "response_steps": [
+      "Close browser immediately",
+      "Do NOT call the number shown",
+      "Run legitimate antivirus scan",
+      "Contact real Apple Support if concerned"
+    ],
+    "urgency_level": "high"
+  },
+  {
+    "scam_type": "Phishing iCloud Email",
+    "warning_signs": ["Urgent account suspension notice", "Request for password", "Suspicious sender address"],
+    "response_steps": [
+      "Do NOT click any links in email",
+      "Check sender address carefully",
+      "Log into iCloud directly via browser",
+      "Report phishing to Apple"
+    ],
+    "urgency_level": "medium"
+  },
+  {
+    "scam_type": "App Store Gift Card Scam",
+    "warning_signs": ["Request for iTunes/App Store gift cards", "Claims of owed money", "Pressure to buy cards immediately"],
+    "response_steps": [
+      "Explain Apple never requests gift card payments",
+      "Do NOT purchase any gift cards",
+      "Hang up if phone call",
+      "Report scam to authorities"
+    ],
+    "urgency_level": "high"
+  },
+  {
+    "scam_type": "Tech Support Phone Scam",
+    "warning_signs": ["Unsolicited call claiming to be Apple", "Request for remote access", "Pressure to pay for fake services"],
+    "response_steps": [
+      "Apple does not make unsolicited support calls",
+      "Hang up immediately",
+      "Never provide remote access",
+      "Contact Apple directly if concerned"
+    ],
+    "urgency_level": "high"
+  }
+]

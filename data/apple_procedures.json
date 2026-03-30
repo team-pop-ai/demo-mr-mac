@@ -1,0 +1,67 @@
+[
+  {
+    "issue_type": "iPhone Mail Setup",
+    "symptoms": ["Cannot receive emails", "Mail app not syncing", "Account setup failed"],
+    "steps": [
+      "Go to Settings > Mail > Accounts",
+      "Tap 'Add Account' and select email provider",
+      "Enter email address and password",
+      "Verify server settings (IMAP/POP3)",
+      "Test by sending a test email"
+    ],
+    "escalation_triggers": ["Multiple account failures", "Corporate Exchange issues"],
+    "estimated_time": "5-10 minutes"
+  },
+  {
+    "issue_type": "iOS Update Problems",
+    "symptoms": ["Update stuck", "Insufficient storage", "Update won't download"],
+    "steps": [
+      "Check available storage (need 2GB+ free)",
+      "Connect to stable Wi-Fi network",
+      "Go to Settings > General > Software Update",
+      "Delete unused apps if storage low",
+      "Restart device and retry update"
+    ],
+    "escalation_triggers": ["Repeated update failures", "Device won't boot after update"],
+    "estimated_time": "15-30 minutes"
+  },
+  {
+    "issue_type": "Apple ID Password Reset",
+    "symptoms": ["Forgotten password", "Account locked", "Two-factor authentication issues"],
+    "steps": [
+      "Go to appleid.apple.com",
+      "Click 'Forgot Apple ID or password'",
+      "Enter Apple ID email address",
+      "Choose reset method (email or security questions)",
+      "Follow verification steps"
+    ],
+    "escalation_triggers": ["No access to recovery email", "Lost all trusted devices"],
+    "estimated_time": "10-15 minutes"
+  },
+  {
+    "issue_type": "iPhone Storage Full",
+    "symptoms": ["Cannot take photos", "Apps won't update", "Low storage warnings"],
+    "steps": [
+      "Go to Settings > General > iPhone Storage",
+      "Review storage usage by app",
+      "Delete unused apps and photos",
+      "Enable iCloud Photo Library",
+      "Clear Safari cache and downloads"
+    ],
+    "escalation_triggers": ["System data taking excessive space"],
+    "estimated_time": "10-20 minutes"
+  },
+  {
+    "issue_type": "Mac Wi-Fi Connection Issues",
+    "symptoms": ["Cannot connect to Wi-Fi", "Slow internet speed", "Frequent disconnections"],
+    "steps": [
+      "Click Wi-Fi icon in menu bar",
+      "Turn Wi-Fi off and on again",
+      "Forget and reconnect to network",
+      "Reset network settings in System Preferences",
+      "Check for software updates"
+    ],
+    "escalation_triggers": ["Hardware antenna issues", "Enterprise network problems"],
+    "estimated_time": "5-15 minutes"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "scenario_name": "iPhone Mail Setup Failure",
+    "customer_complaint": "My iPhone won't receive emails from my work account. I keep getting an error message that says 'Cannot Get Mail'.",
+    "screen_description": "iPhone Settings app showing Mail > Accounts with failed Exchange account setup",
+    "expected_resolution": "Configure Exchange server settings manually with correct SMTP and IMAP settings"
+  },
+  {
+    "scenario_name": "Suspicious Apple ID Email",
+    "customer_complaint": "I got an email saying my Apple ID will be suspended unless I verify my information immediately. It looks official but I'm not sure.",
+    "screen_description": "Email with Apple logo showing urgent account verification request with suspicious links",
+    "expected_resolution": "Identify as phishing attempt, educate customer on legitimate Apple communications"
+  },
+  {
+    "scenario_name": "iOS Update Stuck",
+    "customer_complaint": "My iPhone has been trying to update to iOS 17 for 3 hours but it's stuck on the Apple logo screen.",
+    "screen_description": "iPhone screen showing Apple logo with progress bar stuck at 50%",
+    "expected_resolution": "Force restart device, check storage space, reattempt update via iTunes if necessary"
+  },
+  {
+    "scenario_name": "Mac Running Slowly",
+    "customer_complaint": "My MacBook Air is running extremely slowly lately and I keep getting pop-ups saying my computer is infected with viruses.",
+    "screen_description": "Browser showing fake virus alert pop-up with suspicious contact number",
+    "expected_resolution": "Identify scareware, close malicious browser tabs, run legitimate malware scan"
+  },
+  {
+    "scenario_name": "Apple Pencil Not Working",
+    "customer_complaint": "My Apple Pencil stopped working with my iPad. It won't draw anything and doesn't seem to be connecting.",
+    "screen_description": "iPad Settings showing Apple Pencil not detected in Bluetooth devices",
+    "expected_resolution": "Re-pair Apple Pencil, check battery level, ensure compatible iPad model"
+  }
+]

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Mac Support Copilot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>🍎 Mr. Mac Support Copilot</h1>
+        <p>Live Call Assistant for Apple Technical Support</p>
+    </header>
+
+    <div class="main-container">
+        <div class="input-section">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-placeholder">
+                    <div class="upload-icon">📱</div>
+                    <p>Drag & drop screenshot from SharePlay</p>
+                    <p class="upload-hint">or click to browse</p>
+                    <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                </div>
+                <div class="preview-area" id="previewArea" style="display: none;">
+                    <img id="previewImage" alt="Screenshot preview">
+                    <button id="removeImage" class="remove-btn">×</button>
+                </div>
+            </div>
+
+            <div class="conversation-input">
+                <label for="conversation">Customer Conversation:</label>
+                <textarea id="conversation" placeholder="Paste conversation transcript here... What is the customer saying about their issue?"></textarea>
+            </div>
+
+            <div class="action-buttons">
+                <button id="analyzeBtn" class="primary-btn">🔍 Analyze Support Call</button>
+                <button id="categorizeBtn" class="secondary-btn">📋 Categorize Issue</button>
+            </div>
+        </div>
+
+        <div class="results-section">
+            <div class="guidance-panel" id="guidancePanel">
+                <h3>Real-time Guidance</h3>
+                <div class="guidance-content" id="guidanceContent">
+                    <p class="placeholder-text">Upload a screenshot and conversation to get AI-powered troubleshooting guidance</p>
+                </div>
+            </div>
+
+            <div class="quick-procedures">
+                <h4>Quick Access</h4>
+                <div class="procedure-links">
+                    <button class="procedure-btn" data-type="email">📧 Email Setup</button>
+                    <button class="procedure-btn" data-type="scam">⚠️ Scam Alert</button>
+                    <button class="procedure-btn" data-type="ios">📱 iOS Issues</button>
+                    <button class="procedure-btn" data-type="escalate">🆘 Escalate</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="status-bar">
+        <div class="status-indicator" id="statusIndicator">Ready</div>
+        <div class="customer-info">Call Duration: <span id="callTimer">--:--</span></div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

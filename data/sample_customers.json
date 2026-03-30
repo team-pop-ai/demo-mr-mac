@@ -1,0 +1,37 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "name": "Sarah Johnson",
+    "device_type": "iPhone 14 Pro",
+    "previous_issues": ["Mail setup", "iOS update"],
+    "appointment_history": ["2024-01-15", "2023-11-22"]
+  },
+  {
+    "customer_id": "CUST-002", 
+    "name": "Mike Chen",
+    "device_type": "MacBook Air M2",
+    "previous_issues": ["Wi-Fi connection", "Time Machine backup"],
+    "appointment_history": ["2024-02-03"]
+  },
+  {
+    "customer_id": "CUST-003",
+    "name": "Emily Rodriguez",
+    "device_type": "iPad Pro",
+    "previous_issues": ["Apple Pencil pairing", "App Store purchases"],
+    "appointment_history": ["2023-12-10", "2024-01-08"]
+  },
+  {
+    "customer_id": "CUST-004",
+    "name": "Robert Thompson",
+    "device_type": "iPhone 13",
+    "previous_issues": ["Scam email concern", "Apple ID locked"],
+    "appointment_history": ["2024-01-20"]
+  },
+  {
+    "customer_id": "CUST-005",
+    "name": "Lisa Park",
+    "device_type": "iMac 24-inch",
+    "previous_issues": ["Storage management", "Photo library sync"],
+    "appointment_history": ["2023-10-15", "2023-11-30", "2024-01-12"]
+  }
+]
